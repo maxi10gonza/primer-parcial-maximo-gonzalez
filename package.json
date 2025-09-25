@@ -7,7 +7,11 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "ts-node src/index.ts"
+    "dev": "ts-node src/index.ts",
+    "singleton": "ts-node src/singleton.ts",
+    "observer": "ts-node src/observer.ts",
+    "adapter": "ts-node src/adapter.ts",
+    "factory": "ts-node src/factory.ts"
   },
   "keywords": [],
   "author": "",
